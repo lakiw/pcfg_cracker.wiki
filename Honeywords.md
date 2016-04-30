@@ -16,6 +16,8 @@ The following command will generate 100 honeywords from a saved grammar
 
 + The honeywords \***will**\* leak information about the training set. Please keep that in mind
 
++ If you want the honeywords to conform to a password creation policy I would recommend training the grammar on passwords that meet that policy. With the current way the included training program works, you will also need to do some post-creation validity checks using a different program, (like grep), to filter out honeywords that don't meet the password creation policy.
+
 ## Example Honeywords Generated With This Tool
 **My apologies for the non-work appropriate words but that's how people create passwords**
 
