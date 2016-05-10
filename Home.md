@@ -2,6 +2,7 @@
 
 ## Documentation
 + [[Honeywords|honeywords]]
++ [[Developer Notes|Developer-Notes]]
 
 ## Python PCFG Cracker Re-Write Status:
 1. Training Program's Core Functionality: Done
