@@ -1,3 +1,6 @@
+### May 18th, 2016
+I've been messing around with regenerating the priority queue with a max probability threshold. The issue I'm running into is that I want to support any generic PCFG with the core grammar, but that makes it very difficult to implement regenerate with max with any sort of reasonable performance. If anyone has any ideas I'm all ears. In the meantime I'm debating if I want to leave this feature off or if I want to set it up to work with the specialized grammar in use right now. I'm not a fan of either one of those options.
+
 ### May 10th, 2016
 There currently are a number of features on my To-Do list for this project that I've variously been working and procrastinating on.
 
