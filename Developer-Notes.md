@@ -1,3 +1,6 @@
+### June 14th, 2016
+Currently cleaning up the code to get a Beta release ready to push into the Main branch. The core guess generator is running, though I still haven't added the ability to regenerate the priority queue yet. I have split off the whole "backup storage" process into it's own thread + class so more inventive options can be applied later while limiting the main performance impact. Also the "guess generation" functionality has been split into a different process from the "next pre-terminal" functionality so they can be done in parallel. Long story short, it's still missing some features and is slow, but I think it's at a point where it may be useful for other people.
+
 ### May 18th, 2016
 I've been messing around with regenerating the priority queue with a max probability threshold. The issue I'm running into is that I want to support any generic PCFG with the core grammar, but that makes it very difficult to implement regenerate with max with any sort of reasonable performance. If anyone has any ideas I'm all ears. In the meantime I'm debating if I want to leave this feature off or if I want to set it up to work with the specialized grammar in use right now. I'm not a fan of either one of those options.
 
