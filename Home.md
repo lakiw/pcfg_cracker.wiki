@@ -3,6 +3,7 @@
 ## Documentation
 + [[Honeywords|honeywords]]
 + [[Developer Notes|Developer-Notes]]
++ [[Cracking Passwords with PCFG_Manager.py|Cracking-Passwords-with-PCFG_Manager.py]]
 
 ## Python PCFG Cracker Re-Write Status:
 1. Training Program's Core Functionality: Done
