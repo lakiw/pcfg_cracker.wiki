@@ -1,6 +1,6 @@
 ## Requirements
 - Python3
-- The "chardet" python package. Use Pip3 install chardet. This is used to detect encoding of your training password sets.
+- The "chardet" python package. Use pip3 install chardet. This is used to detect encoding of your training password sets.
 
 ## Training a New Ruleset
 First make sure the password dataset you are training on fulfills the following requirements:
