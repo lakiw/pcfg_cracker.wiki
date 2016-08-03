@@ -55,3 +55,12 @@ Now run the included pcfg_trainer.py
                             specified autodetect is used
       --verbose, -v         Turns on verbose output
 
+## Cracking Passwords with John the Ripper
+Note, use JtR just like you normally would. The only differences are that instead of an attack mode select "-stdin", and then pipe the output of pcfg_manager.py into it:
+
+    python3 pcfg_manger -r Default | ./john -stdin -format=raw-md5 passwords.hsh
+
+## Cracking Passwords with Hashcat
+Note, it is highly recommended to use Hashcat 3.0 or newer.  Use hashcat as you normally would but don't specify an attack type and pipe the guesses from pcfg_manger.py into it. For the example below it is cracking raw MD5:
+
+    python3 ./pcfg_manager.py -r Default | ../../../../hashcat/hashcat/hashcat -m 0 passwords.hsh
