@@ -10,7 +10,7 @@ First make sure the password dataset you are training on fulfills the following 
 - The training passwords should be saved in a flat newline delimitated file. Do not include usernames or hashes. I know there's some code in there to process John the Ripper POT files. I don't recommend using that since if the hash is unsalted you will not get duplicate passwords included in your training
 
 Now run the included pcfg_trainer.py
-- python3 pcfg_trainer.py -t training_passwords.txt -o My_New_Rule
+- python3 pcfg_trainer.py -r training_passwords.txt -o My_New_Rule
 
 ## Help Page for the PCFG Trainer
     python_pcfg_cracker laki$ python3 pcfg_trainer.py -h
@@ -48,7 +48,7 @@ Now run the included pcfg_trainer.py
       -h, --help            show this help message and exit
       --output RULESET_NAME, -o RULESET_NAME
                             Name of generated ruleset. Default is "Default"
-      --training TRAINING_SET, -t TRAINING_SET
+      --rule TRAINING_SET, -r TRAINING_SET
                             The training set of passwords to train from
       --encoding ENCODING, -e ENCODING
                             File encoding to read the input training set. If not
